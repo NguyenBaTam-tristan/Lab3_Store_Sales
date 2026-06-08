@@ -1,0 +1,12 @@
+# Chặn thư mục môi trường ảo
+env/
+.venv/
+__pycache__/
+*.pyc
+
+# Chặn các file dữ liệu nặng (Kaggle dataset)
+*.csv
+*.zip
+
+# Ngoại trừ file master_clean_data.csv nếu nó nhẹ và cần cho nhóm
+# !master_clean_data.csv
